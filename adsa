@@ -1,0 +1,276 @@
+[33mcommit 7b9946aea290a8b4730a908a895e0a80d04cc709[m[33m ([m[1;36mHEAD -> [m[1;32mfeat/TSH-1310/cart[m[33m, [m[1;31morigin/feat/TSH-1310/cart[m[33m, [m[1;31morigin/develop[m[33m, [m[1;32mdevelop[m[33m)[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Sat Oct 19 13:31:04 2024 +0530
+
+    express flag added
+
+[33mcommit 9a46d68b0575374d014ac24dfc931cc0e4f2e0c7[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Fri Oct 18 23:36:18 2024 +0530
+
+    address data added
+
+[33mcommit 68f951eb5f81b1fdc8fb063a855ebf317b494b9e[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Fri Oct 18 19:38:14 2024 +0530
+
+    promocode additional fields added
+
+[33mcommit 173226e1dcc7e53caa735704c1763f20314c1f38[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Fri Oct 18 19:24:53 2024 +0530
+
+    address location added
+
+[33mcommit 046b2af39b5102e7b7d21c7ef5baabfbff7ae4da[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Fri Oct 18 18:57:07 2024 +0530
+
+    delivery charge added
+
+[33mcommit 1c6a2dacfac6af364da72f50aa8c7ef337182141[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Wed Oct 16 15:14:27 2024 +0530
+
+    express product api
+
+[33mcommit 5f364b92c1ab1bfdf7e1df0ce991a9e82aabb1d8[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Wed Oct 16 13:41:40 2024 +0530
+
+    apply and remove coupons and coins api added
+
+[33mcommit bea553aa11a9ea3c1092e7dcc490fa3c3244e982[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Wed Oct 16 10:30:51 2024 +0530
+
+    get nearest store api: remove token verification
+
+[33mcommit 881cdd571ca7b23d674783caef4bc2bd94c3e3eb[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Tue Oct 15 12:45:58 2024 +0530
+
+    search tag with category
+
+[33mcommit f505b7ad841fccd99461cad3ffd0683c5e9661d5[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Mon Oct 14 20:08:26 2024 +0530
+
+    testimonial and subscription
+
+[33mcommit cb5b8e0d52a574ce001d87f946b0078f8909bb7b[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Sat Oct 12 10:27:26 2024 +0530
+
+    user verification removed from prouct apis
+
+[33mcommit 92461f70f0f8b2337354904c35ce0fa261fba6c7[m[33m ([m[1;31morigin/feat/TSH-976/store-management-apis[m[33m)[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Fri Oct 11 10:01:54 2024 +0530
+
+    store management apis
+
+[33mcommit 7260dc77bd4873f07ccb4309c86236c2424c1c9a[m
+Merge: 429ad22 2edc61e
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Sun Sep 29 16:34:46 2024 +0530
+
+    Merge pull request #8 from TRILIA-SOLUTIONS/feat/TSH-987/ticket
+    
+    Feat/tsh 987/ticket
+
+[33mcommit 2edc61e22e2d5029a902e77ddf6edebb17165173[m[33m ([m[1;31morigin/feat/TSH-987/ticket[m[33m, [m[1;32mfeat/TSH-987/ticket[m[33m)[m
+Merge: 2e331d5 429ad22
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Sun Sep 29 16:33:45 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-987/ticket
+
+[33mcommit 2e331d50020c2e153e15836a92dffdd83e47bd93[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Sun Sep 29 16:33:05 2024 +0530
+
+    doe
+
+[33mcommit 429ad2258eb8a041b726e55d9564c13c50e789c4[m
+Merge: 70be129 668cdd5
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Wed Sep 25 09:43:00 2024 +0530
+
+    Merge pull request #7 from TRILIA-SOLUTIONS/feat/TSH-988/notifications
+    
+    Feat/tsh 988/notifications
+
+[33mcommit 668cdd551bb5e7c443c64359795a2889664ce673[m[33m ([m[1;31morigin/feat/TSH-988/notifications[m[33m, [m[1;32mfeat/TSH-988/notifications[m[33m)[m
+Merge: 4ed6f00 70be129
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Wed Sep 25 09:41:23 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-988/notifications
+
+[33mcommit 4ed6f00db565b8de7f03b714c454ce5a4393d707[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Wed Sep 25 09:40:48 2024 +0530
+
+    done
+
+[33mcommit 70be12934d5f7d484cfc8ef561afc8bea9da95fa[m
+Merge: 227882c 04746db
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Mon Sep 23 16:42:04 2024 +0530
+
+    Merge pull request #6 from TRILIA-SOLUTIONS/feat/TSH-981/NewsLetter
+    
+    Feat/tsh 981/news letter
+
+[33mcommit 04746dbbc65b976e950a3259ebca32decc2141b4[m[33m ([m[1;31morigin/feat/TSH-981/NewsLetter[m[33m, [m[1;32mfeat/TSH-981/NewsLetter[m[33m)[m
+Merge: bfa9afc 227882c
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 16:41:16 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-981/NewsLetter
+
+[33mcommit bfa9afcc039bb56a0afbec58dd1c90fe3d2ac7de[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 16:40:43 2024 +0530
+
+    done
+
+[33mcommit 227882c62b78324a571b778a1b13ec5b1a4067d9[m
+Merge: 814d646 2cc9cd3
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Mon Sep 23 12:59:51 2024 +0530
+
+    Merge pull request #5 from TRILIA-SOLUTIONS/feat/TSH-983/timeslot
+    
+    Feat/tsh 983/timeslot
+
+[33mcommit 2cc9cd3b76cad9a96f205216e501fb3524cc5526[m[33m ([m[1;31morigin/feat/TSH-983/timeslot[m[33m, [m[1;32mfeat/TSH-985/usermodule[m[33m, [m[1;32mfeat/TSH-983/timeslot[m[33m)[m
+Merge: 7d76c88 814d646
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 12:59:09 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-983/timeslot
+
+[33mcommit 7d76c88baf687bedbc0367ba642f8812bb316bb0[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 12:58:33 2024 +0530
+
+    complted
+
+[33mcommit 814d646b1e09f41e1fcda46a317493ad648f717c[m
+Merge: 5d9f41e c5882ae
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Mon Sep 23 12:50:13 2024 +0530
+
+    Merge pull request #4 from TRILIA-SOLUTIONS/feat/TSH-983/timeslot
+    
+    Feat/tsh 983/timeslot
+
+[33mcommit c5882ae119b867ef0b1398c1c8bc57793b59849e[m
+Merge: 0f4e51e 5d9f41e
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 12:49:31 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-983/timeslot
+
+[33mcommit 0f4e51e0d93bb2db24fe029dec5458b18737e54f[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 12:48:52 2024 +0530
+
+    done
+
+[33mcommit 5d9f41e17d51664db76182db132865fad4350f4a[m
+Merge: 652806e 8089e1d
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Mon Sep 23 11:55:37 2024 +0530
+
+    Merge pull request #3 from TRILIA-SOLUTIONS/feat/TSH-982/addresses
+    
+    Feat/tsh 982/addresses
+
+[33mcommit 8089e1da1cef272465acb40a1ddd0c7fa41c82f2[m[33m ([m[1;31morigin/feat/TSH-982/addresses[m[33m, [m[1;32mfeat/TSH-982/addresses[m[33m)[m
+Merge: 3cc6fd6 652806e
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 11:54:40 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-982/addresses
+
+[33mcommit 3cc6fd60f6d5bc93d9b6a927008b4a513e9e2b99[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Mon Sep 23 11:54:09 2024 +0530
+
+    done
+
+[33mcommit 652806ea78c429aacc2fed878668226982d8adae[m
+Merge: a506476 9ba2bc7
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Sun Sep 22 16:07:23 2024 +0530
+
+    Merge pull request #2 from TRILIA-SOLUTIONS/feat/TSH-979/promocode
+    
+    completed
+
+[33mcommit c25b4b6c2c5d774a967a5f85b386221adbe2e7ac[m[33m ([m[1;32mfeat/TSH-979/promocode[m[33m)[m
+Merge: 9ba2bc7 a506476
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Sun Sep 22 16:05:40 2024 +0530
+
+    Merge branch 'develop' into feat/TSH-979/promocode
+
+[33mcommit 9ba2bc70280c7685b8f15affb53401629d0652a6[m[33m ([m[1;31morigin/feat/TSH-979/promocode[m[33m)[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Sun Sep 22 16:04:12 2024 +0530
+
+    completed
+
+[33mcommit a50647643803e3b338adc17dec7a39e4dca45774[m
+Merge: 849e86f 05c16c1
+Author: arunjith22 <arunjith.surendran@triliasolutions.com>
+Date:   Sun Sep 22 15:37:34 2024 +0530
+
+    Merge pull request #1 from TRILIA-SOLUTIONS/feat/TSH-979/promocode
+    
+    feat/TSH-979/promocode done
+
+[33mcommit 05c16c16657593f3997827eeaffe12f3c27c4c9e[m
+Author: arunjithsurendran22 <arunjithsurendran22@gmail.com>
+Date:   Sun Sep 22 15:35:24 2024 +0530
+
+    feat/TSH-979/promocode done
+
+[33mcommit 849e86f227fb1b5158d08cc0be4766e05f13d1a8[m
+Author: Anjal-srv <anjal@srvinfotech.in>
+Date:   Thu Sep 19 00:45:32 2024 +0530
+
+    category add, update, delete apis added
+
+[33mcommit 61ed004e6457aa0900a26a2c79ab1242fa690bec[m
+Author: Anjal-srv <anjal@srvinfotech.in>
+Date:   Mon Sep 16 20:14:14 2024 +0530
+
+    list banner for web/app
+
+[33mcommit 27aae1c2072c32739ebc9c59f45417ed21b55aef[m
+Author: Anjal-srv <anjal@srvinfotech.in>
+Date:   Mon Sep 16 18:49:35 2024 +0530
+
+    list all banners api
+
+[33mcommit 1af6501b80b4e46142c94d3df5139f56a7e4d9dd[m
+Author: Anjal-srv <anjal@srvinfotech.in>
+Date:   Sat Sep 14 14:59:39 2024 +0530
+
+    banner update, delete apis
+
+[33mcommit e62e9aa9f39099a4d5bea36eed678da9719281c5[m
+Author: Anjal-srv <anjal@srvinfotech.in>
+Date:   Fri Sep 13 01:08:42 2024 +0530
+
+    create banner api added
+
+[33mcommit fca7fc7901f96d5c7bbe082700094c394da35963[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/feat/TSH-974/user-authentication-module-apis[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Author: soorajfromtrilia <my@pers.on.al>
+Date:   Tue Sep 10 18:39:19 2024 +0530
+
+    initial commit
